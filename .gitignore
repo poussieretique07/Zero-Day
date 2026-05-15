@@ -1,0 +1,5 @@
+FAMOUS-DDOS/
+Net-Strike/
+*.log
+__pycache__/
+*.pyc

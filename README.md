@@ -1,10 +1,10 @@
-# ZX-DDoS
+# Zero-Day
 
-**ZX-DDoS** is a Python-based **DDoS Tool** for educational and testing purposes only.
+**Zero-Day** is a Python-based **ZeroDay Tool** for educational and testing purposes only.
 
 > **DISCLAIMER:**  
 > This repository is strictly for educational, research, and network testing purposes only.  
-> **The author is not responsible for any misuse or illegal activities.**
+> **Frero si ta mon tools c'est qye t'es un vaillent faut pas de la D sinon je t'encule.**
 
 Repository: [https://github.com/Bogglo/ZX-DDoS](https://github.com/Bogglo/ZX-DDoS)
 
@@ -29,7 +29,7 @@ Repository: [https://github.com/Bogglo/ZX-DDoS](https://github.com/Bogglo/ZX-DDo
 
 ## Description
 
-**ZX-DDoS** is a Distributed Denial of Service (DDoS) tool, written in Python, to help understand the mechanics of network stress testing and security evaluation.  
+**Zero-Day** is a Distributed Denial of Service (DDoS) botnet tool, written in Python, to help understand the mechanics of network stress testing and security evaluation.  
 **Use only in controlled and legal environments.**
 
 ---
@@ -79,7 +79,7 @@ pip install -r requirements.txt
 pkg update && pkg upgrade
 pkg install git python
 git clone https://github.com/Bogglo/ZX-DDoS
-cd ZX-DDoS
+cd Zero-Day
 pip install -r requirements.txt
 python3 start.py
 ```
@@ -90,7 +90,7 @@ python3 start.py
 sudo apt update && sudo apt upgrade
 sudo apt install git python3 python3-pip
 git clone https://github.com/Bogglo/ZX-DDoS
-cd ZX-DDoS
+cd Zero-Day
 pip3 install -r requirements.txt
 python3 start.py
 ```
@@ -101,7 +101,7 @@ python3 start.py
 2. Open `cmd` or PowerShell and run:
     ```sh
     git clone https://github.com/Bogglo/ZX-DDoS
-    cd ZX-DDoS
+    cd Zero-Day
     pip install -r requirements.txt
     python start.py
     ```
@@ -111,7 +111,7 @@ python3 start.py
 ```sh
 brew install git python3
 git clone https://github.com/Bogglo/ZX-DDoS
-cd ZX-DDoS
+cd Zero-Day
 pip3 install -r requirements.txt
 python3 start.py
 ```
@@ -162,7 +162,7 @@ When running `start.py`, you will be **required** to enter the following (no opt
 
 > **For Educational Purposes Only!**
 >
-> ZX-DDoS is designed for security researchers, network administrators, and students to understand DDoS methodologies in a safe, controlled environment.
+> Zeri-Day is designed for security researchers, network administrators, and students to understand DDoS methodologies in a safe, controlled environment.
 >
 > **Do NOT use against networks, servers, or websites without explicit authorization. The author will not be held responsible for any misuse or damage caused by this tool.**
 
